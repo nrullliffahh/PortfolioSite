@@ -9,7 +9,8 @@ RUN javac -encoding UTF-8 -cp "/usr/local/tomcat/lib/servlet-api.jar:/build/lib/
 FROM tomcat:9-jdk8-temurin
 
 RUN rm -rf /usr/local/tomcat/webapps/ROOT \
-    && mkdir -p /usr/local/tomcat/webapps/ROOT/WEB-INF
+    && mkdir -p /usr/local/tomcat/webapps/ROOT/WEB-INF \
+    && printf '\norg.apache.catalina.core.ContainerBase.[Catalina].[localhost].handlers = 2localhost.org.apache.juli.AsyncFileHandler, java.util.logging.ConsoleHandler\n' >> /usr/local/tomcat/conf/logging.properties
 
 COPY index.jsp /usr/local/tomcat/webapps/ROOT/
 COPY assets/ /usr/local/tomcat/webapps/ROOT/assets/
