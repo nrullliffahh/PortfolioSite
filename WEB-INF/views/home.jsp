@@ -307,7 +307,7 @@
         </div></div>
     </section>
 
-    <c:import url="/certificates" context="${pageContext.request.contextPath}" />
+    <c:import url="/certificates" />
 
     <c:set var="contactEmail" value="${initParam.contactEmail}" />
     <section class="contact-section page-width" id="contact">
