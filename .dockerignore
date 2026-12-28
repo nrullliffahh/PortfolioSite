@@ -1,0 +1,4 @@
+.git/
+.github/
+WEB-INF/work/
+**/*.log
