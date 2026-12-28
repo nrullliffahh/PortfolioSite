@@ -1,0 +1,5 @@
+*.class
+*.log
+WEB-INF/classes/
+WEB-INF/work/
+.github/modernize/.runtime/
